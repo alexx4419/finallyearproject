@@ -1,0 +1,121 @@
+.mode-selector {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 15px;
+  background: linear-gradient(135deg, #FFFFFF 0%, #FAF5EB 30%, #F2E8D5 100%);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: var(--radius-lg);
+  color: #5C4B3A;
+  box-shadow: inset 0 2px 5px rgba(255, 255, 255, 1), 0 8px 20px rgba(0, 0, 0, 0.2);
+
+.mode-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.mode-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.current-mode {
+  background: rgba(255, 255, 255, 0.2);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.mode-buttons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 10px;
+}
+
+.mode-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 10px;
+  cursor: pointer;
+  color: #7A6652;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.mode-btn:hover {
+  background: rgba(255, 255, 255, 0.8);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.mode-btn.active {
+  background: linear-gradient(135deg, #FFFFFF 0%, #FDFBF7 100%);
+  color: var(--primary-dark);
+  border: 2px solid #FFFFFF;
+  font-weight: 700;
+  box-shadow: inset 0 1px 2px white, 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.mode-icon {
+  font-size: 20px;
+}
+
+.mode-label {
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.mode-info {
+  margin-top: 5px;
+}
+
+.info-box {
+  background: rgba(255, 255, 255, 0.6);
+  padding: 10px 12px;
+  border-radius: 8px;
+  border-left: 3px solid var(--primary-dark);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.info-description {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.4;
+  opacity: 0.95;
+}
+
+@media (max-width: 768px) {
+  .mode-selector {
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .mode-buttons {
+    grid-template-columns: repeat(auto-fit, minmax(70px, 1fr));
+    gap: 8px;
+  }
+
+  .mode-btn {
+    padding: 10px;
+    font-size: 11px;
+  }
+
+  .mode-icon {
+    font-size: 18px;
+  }
+}
